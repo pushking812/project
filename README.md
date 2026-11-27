@@ -19,4 +19,5 @@ Telegram-бот для управления MCP-сервером с телефо
 Справочник этапа 2 с примерами `curl`: **[docs/api-stage2.md](docs/api-stage2.md)**.
 Этап 3 (рабочая папка, `files`, `output_files`): **[docs/api-stage3.md](docs/api-stage3.md)**.
 OpenAI-совместимый прокси для Cline и других клиентов (режимы `ask` и `code`, переменные, логи): **[mcp/README.md](mcp/README.md)**.
+Запуск серверов в Termux (Android), скрипты `start_servers.sh` и `stop_servers.sh`: **[docs/termux.md](docs/termux.md)**.
 Postman: коллекция и `curls.txt` лежат в `postman/`, готовые прогоны и запуск через Postman CLI описаны в **[docs/postman-runs.md](docs/postman-runs.md)**.

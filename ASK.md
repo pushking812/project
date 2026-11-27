@@ -10,3 +10,6 @@
 - Браузер: после работы вызови `browser_close` (профиль и входы в аккаунты сохраняются). Если окно ждёт человека (капча, вход), сначала `browser_handoff_done`, потом `browser_close`. Состояние смотри через `browser_state`.
 - Чтение и поиск спрашивать не нужно.
 - postman check: tests run with npm test
+- Termux (Android): серверы запускаются через `start_servers.sh` / `stop_servers.sh` (окна `tmux`, сессия `ask-servers`), скрипты `mcp/run_server.sh` и `mcp/run_bot.sh`. Описание: `docs/termux.md`. `ASK_KEY` задаётся только через `export`, остальные переменные Python-серверов в `mcp/.env`. Полный запуск на Android не проверялся (только `bash -n`), VBA/Office там, скорее всего, недоступны.
+- Состояние: документация по Termux добавлена (`docs/termux.md`, ссылка в `README.md`), `ASK.md` обновлён. Дальше: закоммитить и запушить.
+
